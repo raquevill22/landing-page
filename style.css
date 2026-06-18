@@ -1,0 +1,155 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: gray;
+    font-size: 18px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 12px
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 0 150px;
+    font-size: 24px;
+}
+
+.first-section {
+    display: flex;
+    background-color: #1F2937;
+    padding: 100px 150px;
+    gap: 50px
+}
+
+h1 {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    margin: 0px;
+}
+
+.first-section p {
+    font-size: 18px;
+    color: #E5E7EB;
+    max-width: 400px;
+    justify-content: space-between;
+}
+
+.first-section .right {
+    background-color: grey;
+    display: flex;
+    min-width: 500px;
+    align-items: center;
+    justify-content: center;
+}
+
+.first-section .left {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+.left button {
+    background-color: #3882F6;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+}
+
+.second-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.empty-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 150px;
+}
+
+.empty-box {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #3882F6;
+    border-radius: 8px;
+}
+
+.third-section {
+    background-color: #E5E7EB;
+    padding: 100px 150px;
+    font-size: 36px;
+    color:#1F2937;
+    font-weight: 300;
+}
+
+.third-section p {
+    text-align: end;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.fourth-section {
+    background-color: #3882F6;
+    color: white;
+    display: flex;
+    padding: 100px;
+    margin: 100px;
+    border-radius: 8px;
+    font-size: 30px;
+    font-weight: bold;
+    gap: 150px
+}
+
+.fourth-section p {
+    font-weight: normal;
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.fourth-section .right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    background-color: #3882F6;
+    color: white;
+    width: 150px;
+    height: 35px;
+    border-radius: 6px;
+    font-weight: bold;
+    border-color: white;
+}
+
+.footer {
+    background-color: #1F2937;
+    height: 100px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
